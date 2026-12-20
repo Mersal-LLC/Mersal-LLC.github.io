@@ -2,17 +2,17 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="facebook-domain-verification" content="zuu5z55e35q04nowrhw0n0bvv1cviw" />
+<meta name="facebook-domain-verification" content="kyxq64ajs8qczfaattn6fjcpuwurhn" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mersal INC</title>
+<title> النخبة للقرارات والتجارة العامة </title>
 <style>
   :root {
-    --primary: #6d28d9;
-    --primary-dark: #4c1d95;
-    --accent: #f97316;
-    --bg-light: #fdfbff;
-    --text: #292344;
-    --muted: #6b6485;
+    --primary: #1c1917;
+    --primary-dark: #0c0a09;
+    --accent: #b08d57;
+    --bg-light: #faf9f7;
+    --text: #292524;
+    --muted: #6b6460;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -30,7 +30,7 @@
     align-items: center;
     flex-wrap: wrap;
     gap: 12px;
-    box-shadow: 0 2px 12px rgba(109,40,217,0.08);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
     position: sticky;
     top: 0;
     z-index: 10;
@@ -38,11 +38,10 @@
   header .logo {
     font-size: 1.6rem;
     font-weight: bold;
-    background: linear-gradient(90deg, var(--primary), var(--accent));
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    color: var(--primary-dark);
+    letter-spacing: 0.5px;
   }
+  header .logo span { color: var(--accent); }
   nav a {
     color: var(--text);
     text-decoration: none;
@@ -51,10 +50,10 @@
     font-weight: 600;
     transition: color 0.2s;
   }
-  nav a:hover { color: var(--primary); }
+  nav a:hover { color: var(--accent); }
 
   .hero {
-    background: linear-gradient(120deg, #7c3aed 0%, #ec4899 55%, #f97316 100%);
+    background: linear-gradient(135deg, var(--primary-dark), #3f3a36);
     color: #fff;
     text-align: center;
     padding: 100px 5% 80px;
@@ -63,42 +62,13 @@
     font-size: 2.6rem;
     margin-bottom: 14px;
     font-weight: 800;
+    letter-spacing: 1px;
   }
   .hero p {
-    color: #fdf4ff;
+    color: #e7e2db;
     font-size: 1.15rem;
-    max-width: 600px;
+    max-width: 650px;
     margin: 0 auto;
-  }
-
-  .highlight-bar {
-    background: #fff;
-    max-width: 1000px;
-    margin: -40px auto 0;
-    border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(109,40,217,0.15);
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    position: relative;
-    z-index: 2;
-    overflow: hidden;
-  }
-  .highlight-item {
-    padding: 26px 20px;
-    text-align: center;
-    border-inline-end: 1px solid #f1edfb;
-  }
-  .highlight-item:last-child { border-inline-end: none; }
-  .highlight-item .label {
-    font-size: 0.85rem;
-    color: var(--muted);
-    margin-bottom: 6px;
-    font-weight: 600;
-  }
-  .highlight-item .value {
-    font-size: 1.1rem;
-    font-weight: bold;
-    color: var(--primary-dark);
   }
 
   section {
@@ -119,7 +89,7 @@
     width: 55px;
     height: 4px;
     border-radius: 4px;
-    background: linear-gradient(90deg, var(--primary), var(--accent));
+    background: var(--accent);
     margin-top: 8px;
   }
 
@@ -132,17 +102,17 @@
     background: #fff;
     border-radius: 14px;
     overflow: hidden;
-    box-shadow: 0 4px 20px rgba(109,40,217,0.08);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
   }
   .info-table td {
     padding: 16px 20px;
-    border-bottom: 1px solid #f1edfb;
+    border-bottom: 1px solid #f0ece6;
   }
   .info-table td:first-child {
     font-weight: bold;
     color: var(--primary-dark);
     width: 220px;
-    background: #f6f1fe;
+    background: #f7f4ef;
   }
   .info-table tr:last-child td { border-bottom: none; }
 
@@ -156,13 +126,13 @@
     background: #fff;
     padding: 28px 22px;
     border-radius: 16px;
-    box-shadow: 0 4px 20px rgba(109,40,217,0.08);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
     border-inline-start: 4px solid var(--accent);
     transition: transform 0.2s, box-shadow 0.2s;
   }
   .service-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 26px rgba(109,40,217,0.14);
+    box-shadow: 0 8px 26px rgba(0,0,0,0.1);
   }
   .service-card h3 {
     font-size: 1.15rem;
@@ -175,8 +145,8 @@
   }
 
   footer {
-    background: linear-gradient(120deg, #7c3aed, #ec4899);
-    color: #fdf4ff;
+    background: var(--primary-dark);
+    color: #d6d0c8;
     text-align: center;
     padding: 24px 5%;
     font-size: 0.9rem;
@@ -187,56 +157,74 @@
 <body>
 
 <header>
-  <div class="logo">Mersal INC</div>
+  <div class="logo"> النخبة للقرارات والتجارة العامة </span></div>
   <nav>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact Us</a>
-    <a href="#services">Our Services</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل معنا</a>
+    <a href="#services">خدماتنا</a>
   </nav>
 </header>
 
 <div class="hero">
-  <h1>Mersal INC</h1>
-  <p>Professional Media and Marketing Services with High Quality and Excellence</p>
+  <h1>  النخبة للقرارات والتجارة العامة </h1>
+  <p>مقاولات عامة وتوريدات في مجال الرخام والجرانيت ومستلزمات البناء</p>
 </div>
-
-<section id="about" style="margin-top: 20px;">
-  <h2>About Us</h2>
-  <p>
-Mersal INC is a digital marketing company
-    specializing in paid advertising management and professional social media management,
-    with a strong focus on delivering
-    measurable results and a real return on 
-    investment (ROI) for our clients.
+<section id="about">
+  <h2>من نحن</h2><p>
+  النخبة للقرارات والتجارة العامة  شركة متخصصة في المقاولات العامة والتوريدات العمومية
+    نعمل في مجال الرخام والجرانيت، والأسمنت، والرمل، والزلط، ومعدات
+    ومستلزمات البناء، بالإضافة إلى أنشطة الاستيراد والتصدير، بما يضمن
+    توفير مواد ذات جودة عالية لمشروعاتنا وعملائنا.
+    
   </p>
 </section>
 
 <section id="contact">
-  <h2>Contact Us</h2>
+  <h2>تواصل معنا</h2>
   <table class="info-table">
     <tr>
-      <td>Legal business name</td>
-      <td>Mersal INC</td>
+      <td>الاسم التجاري</td>
+      <td>  النخبة للقرارات والتجارة العامة </td>
     </tr>
     <tr>
-      
+      <td>العنوان</td>
+      <td>العراق، محافظة أربيل، مدينة أربيل، شارع جولان 40 متري، أبراج روبي.</td>
     </tr>
     <tr>
-      <td>Address </td>
-      <td> 2481 Sandstone Place, Marietta, GA 30062, USA</td>
+      <td>رقم التليفون</td>
+      <td>+964 770 749 2006</td>
     </tr>
     <tr>
-      <td>Business phone</td>
-      <td>+16055805600</td>
+      <td>ساعات العمل</td>
+      <td>الأحد - الخميس، 8 صباحًا - 5 مساءً</td>
     </tr>
   </table>
 </section>
 
 <section id="services">
-  <h2>Our Services</h2>
+  <h2>خدماتنا</h2>
   <div class="services-grid">
     <div class="service-card">
-     
+      <h3>الرخام والجرانيت</h3>
+      <p>توريد وتوزيع أجود أنواع الرخام والجرانيت لمشروعات البناء والتشطيبات.</p>
+    </div>
+    <div class="service-card">
+      <h3>مواد البناء الأساسية</h3>
+      <p>توريد الأسمنت والرمل والزلط بجودة ومطابقة للمواصفات.</p>
+    </div>
+    <div class="service-card">
+      <h3>معدات ومستلزمات البناء</h3>
+      <p>توفير المعدات والمستلزمات اللازمة لمشروعات المقاولات المختلفة.</p>
+    </div>
+    <div class="service-card">
+      <h3>الاستيراد والتصدير</h3>
+      <p>أنشطة استيراد وتصدير مواد ومعدات البناء بما يخدم السوق المحلي والخارجي.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  جميع الحقوق محفوظة &copy; 2026 
 </footer>
 
 </body>
